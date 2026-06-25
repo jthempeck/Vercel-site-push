@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+}
+
+@layer utilities {
+  .cell-input {
+    @apply w-full bg-transparent text-center text-sm focus:outline-none focus:bg-blue-50 focus:ring-1 focus:ring-blue-400 rounded px-1 py-0.5 transition-colors;
+  }
+  .goal-met {
+    @apply text-green-700 font-semibold;
+  }
+  .goal-missed {
+    @apply text-red-600;
+  }
+}
